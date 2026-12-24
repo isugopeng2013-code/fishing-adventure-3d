@@ -1,0 +1,26 @@
+{
+  "name": "Fishing Adventure 3D – Dunia Memancing",
+  "short_name": "Fishing 3D",
+  "description": "Permainan pengembaraan memancing 3D interaktif dalam Bahasa Melayu Malaysia untuk kanak-kanak.",
+  "lang": "ms-MY",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0d5b86",
+  "theme_color": "#0ea5e9",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
